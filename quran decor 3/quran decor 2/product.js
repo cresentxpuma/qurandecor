@@ -1,0 +1,81 @@
+// product.js
+const products = [
+  // AW products
+  { id: "aw1", name: "AW1", description: "lorem epsum", price: 150, img: "images/aw1.jpg" },
+  { id: "aw2", name: "AW2", description: "lorem epsum", price: 150, img: "images/aw2.jpg" },
+  { id: "aw3", name: "AW3", description: "lorem epsum", price: 150, img: "images/aw3.jpg" },
+  { id: "aw4", name: "AW4", description: "lorem epsum", price: 150, img: "images/aw4.jpg" },
+  { id: "aw5", name: "AW5", description: "lorem epsum", price: 150, img: "images/aw5.jpg" },
+  { id: "aw6", name: "AW6", description: "lorem epsum", price: 150, img: "images/aw6.jpg" },
+  { id: "aw7", name: "AW7", description: "lorem epsum", price: 150, img: "images/aw7.jpg" },
+  { id: "aw8", name: "AW8", description: "lorem epsum", price: 150, img: "images/aw8.jpg" },
+  { id: "aw9", name: "AW9", description: "lorem epsum", price: 150, img: "images/aw9.jpg" },
+  { id: "aw10", name: "AW10", description: "lorem epsum", price: 150, img: "images/aw10.jpg" },
+  { id: "aw11", name: "AW11", description: "lorem epsum", price: 150, img: "images/aw11.jpg" },
+  { id: "aw12", name: "AW12", description: "lorem epsum", price: 150, img: "images/aw12.jpg" },
+  { id: "aw13", name: "AW13", description: "lorem epsum", price: 150, img: "images/aw13.jpg" },
+  { id: "aw14", name: "AW14", description: "lorem epsum", price: 150, img: "images/aw14.jpg" },
+  { id: "aw15", name: "AW15", description: "lorem epsum", price: 150, img: "images/aw15.jpg" },
+  { id: "aw16", name: "AW16", description: "lorem epsum", price: 150, img: "images/aw16.jpg" },
+  { id: "aw17", name: "AW17", description: "lorem epsum", price: 150, img: "images/aw17.jpg" },
+  { id: "aw18", name: "AW18", description: "lorem epsum", price: 150, img: "images/aw18.jpg" },
+  { id: "aw19", name: "AW19", description: "lorem epsum", price: 150, img: "images/aw19.jpg" },
+  { id: "aw20", name: "AW20", description: "lorem epsum", price: 150, img: "images/aw20.jpg" },
+  { id: "aw21", name: "AW21", description: "lorem epsum", price: 150, img: "images/aw21.jpg" },
+  { id: "aw22", name: "AW22", description: "lorem epsum", price: 150, img: "images/aw22.jpg" },
+
+  // CM products
+  { id: "cm1", name: "CM1", description: "lorem epsum", price: 150, img: "images/cm1.jpg" },
+  { id: "cm2", name: "CM2", description: "lorem epsum", price: 150, img: "images/cm2.jpg" },
+  { id: "cm3", name: "CM3", description: "lorem epsum", price: 150, img: "images/cm3.jpg" },
+  { id: "cm4", name: "CM4", description: "lorem epsum", price: 150, img: "images/cm4.jpg" },
+  { id: "cm5", name: "CM5", description: "lorem epsum", price: 150, img: "images/cm5.jpg" },
+  { id: "cm6", name: "CM6", description: "lorem epsum", price: 150, img: "images/cm6.jpg" },
+  { id: "cm7", name: "CM7", description: "lorem epsum", price: 150, img: "images/cm7.jpg" },
+  { id: "cm8", name: "CM8", description: "lorem epsum", price: 150, img: "images/cm8.jpg" },
+
+  // FA products
+  { id: "fa1", name: "FA1", description: "lorem epsum", price: 150, img: "images/fa1.jpg" },
+  { id: "fa2", name: "FA2", description: "lorem epsum", price: 150, img: "images/fa2.jpg" },
+  { id: "fa3", name: "FA3", description: "lorem epsum", price: 150, img: "images/fa3.jpg" },
+  { id: "fa4", name: "FA4", description: "lorem epsum", price: 150, img: "images/fa4.jpg" },
+  { id: "fa5", name: "FA5", description: "lorem epsum", price: 150, img: "images/fa5.jpg" },
+  { id: "fa6", name: "FA6", description: "lorem epsum", price: 150, img: "images/fa6.jpg" },
+  { id: "fa7", name: "FA7", description: "lorem epsum", price: 150, img: "images/fa7.jpg" },
+  { id: "fa8", name: "FA8", description: "lorem epsum", price: 150, img: "images/fa8.jpg" },
+  { id: "fa9", name: "FA9", description: "lorem epsum", price: 150, img: "images/fa9.jpg" },
+  { id: "fa10", name: "FA10", description: "lorem epsum", price: 150, img: "images/fa10.jpg" },
+  { id: "fa11", name: "FA11", description: "lorem epsum", price: 150, img: "images/fa11.jpg" },
+  { id: "fa12", name: "FA12", description: "lorem epsum", price: 150, img: "images/fa12.jpg" },
+
+  // M products
+  { id: "m1", name: "M1", description: "lorem epsum", price: 150, img: "images/m1.jpg" },
+  { id: "m2", name: "M2", description: "lorem epsum", price: 150, img: "images/m2.jpg" },
+  { id: "m3", name: "M3", description: "lorem epsum", price: 150, img: "images/m3.jpg" },
+
+  // S products
+  { id: "s1", name: "S1", description: "lorem epsum", price: 150, img: "images/s1.jpg" },
+  { id: "s2", name: "S2", description: "lorem epsum", price: 150, img: "images/s2.jpg" },
+  { id: "s3", name: "S3", description: "lorem epsum", price: 150, img: "images/s3.jpg" },
+  { id: "s4", name: "S4", description: "lorem epsum", price: 150, img: "images/s4.jpg" },
+  { id: "s5", name: "S5", description: "lorem epsum", price: 150, img: "images/s5.jpg" },
+  { id: "s6", name: "S6", description: "lorem epsum", price: 150, img: "images/s6.jpg" },
+  { id: "s7", name: "S7", description: "lorem epsum", price: 150, img: "images/s7.jpg" },
+  { id: "s8", name: "S8", description: "lorem epsum", price: 150, img: "images/s8.jpg" },
+  { id: "s9", name: "S9", description: "lorem epsum", price: 150, img: "images/s9.jpg" },
+  { id: "s10", name: "S10", description: "lorem epsum", price: 150, img: "images/s10.jpg" },
+  { id: "s11", name: "S11", description: "lorem epsum", price: 150, img: "images/s11.jpg" },
+  { id: "s12", name: "S12", description: "lorem epsum", price: 150, img: "images/s12.jpg" },
+  { id: "s13", name: "S13", description: "lorem epsum", price: 150, img: "images/s13.jpg" },
+  { id: "s14", name: "S14", description: "lorem epsum", price: 150, img: "images/s14.jpg" },
+  { id: "s15", name: "S15", description: "lorem epsum", price: 150, img: "images/s15.jpg" },
+  { id: "s16", name: "S16", description: "lorem epsum", price: 150, img: "images/s16.jpg" },
+  { id: "s17", name: "S17", description: "lorem epsum", price: 150, img: "images/s17.jpg" },
+  { id: "s18", name: "S18", description: "lorem epsum", price: 150, img: "images/s18.jpg" },
+  { id: "s19", name: "S19", description: "lorem epsum", price: 150, img: "images/s19.jpg" },
+  { id: "s20", name: "S20", description: "lorem epsum", price: 150, img: "images/s20.jpg" },
+
+  // WA products
+  { id: "wa1", name: "WA1", description: "lorem epsum", price: 150, img: "images/wa1.jpg" },
+  { id: "wa2", name: "WA2", description: "lorem epsum", price: 150, img: "images/wa2.jpg" }
+];
